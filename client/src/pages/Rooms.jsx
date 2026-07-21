@@ -46,7 +46,7 @@ const allRooms = [
     img: s10, name: 'Family Suite', category: 'Family',
     price: '$310', beds: '2 Queen Beds', guests: 4, size: '72 m²',
     features: ['2 Bedrooms', 'Kitchenette', 'Kids Amenities', 'Living Room'],
-    desc: 'Spacious two-bedroom suite with a separate living area, kitchenette, and dedicated kids' amenities. Perfect for families.',
+    desc: "Spacious two-bedroom suite with a separate living area, kitchenette, and dedicated kids' amenities. Perfect for families.",
   },
   {
     img: s11, name: 'Penthouse Suite', category: 'Suite',
@@ -70,7 +70,7 @@ const allRooms = [
     img: s14, name: 'Honeymoon Suite', category: 'Suite',
     price: '$350', beds: '1 King Bed', guests: 2, size: '58 m²',
     features: ['Rose Petal Setup', 'Champagne', 'Couples Spa', 'Ocean View'],
-    desc: 'Celebrate love in style with rose petal turndown service, Champagne on arrival, and a complimentary couples' spa session.',
+    desc: "Celebrate love in style with rose petal turndown service, Champagne on arrival, and a complimentary couples' spa session.",
   },
   {
     img: s15, name: 'Business Studio', category: 'Standard',
