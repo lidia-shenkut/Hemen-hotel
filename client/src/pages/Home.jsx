@@ -60,12 +60,12 @@ const slideVariants = {
 };
 
 const rooms = [
-  { img: s6,  name: 'Deluxe Suite',      desc: 'Spacious suite with king bed, ocean view balcony and premium amenities.',  price: '$250/night' },
-  { img: s7,  name: 'Superior Room',     desc: 'Elegant room with twin beds, city views and complimentary breakfast.',       price: '$140/night' },
-  { img: s8,  name: 'Executive Suite',   desc: 'Top-floor executive suite with private lounge and butler service.',          price: '$380/night' },
-  { img: s9,  name: 'Classic Room',      desc: 'Cosy, well-appointed room perfect for business or leisure travel.',          price: '$95/night'  },
-  { img: s10, name: 'Family Suite',      desc: 'Two-bedroom suite with a separate living area, ideal for families.',         price: '$310/night' },
-  { img: s11, name: 'Penthouse Suite',   desc: 'Our finest suite: panoramic views, private pool and full concierge.',        price: '$650/night' },
+  { img: s6,  name: 'Deluxe Suite',    desc: 'Spacious suite with king bed, city view balcony and premium amenities.',  price: 'ETB 14,500/night' },
+  { img: s7,  name: 'Superior Room',   desc: 'Elegant room with twin beds, city views and complimentary breakfast.',     price: 'ETB 8,200/night'  },
+  { img: s8,  name: 'Executive Suite', desc: 'Top-floor executive suite with private lounge and butler service.',        price: 'ETB 22,000/night' },
+  { img: s9,  name: 'Classic Room',    desc: 'Cosy, well-appointed room perfect for business or leisure travel.',        price: 'ETB 5,500/night'  },
+  { img: s10, name: 'Family Suite',    desc: 'Two-bedroom suite with a separate living area, ideal for families.',       price: 'ETB 18,000/night' },
+  { img: s11, name: 'Penthouse Suite', desc: 'Our finest suite: panoramic views, private pool and full concierge.',      price: 'ETB 38,000/night' },
 ];
 
 const amenities = [
