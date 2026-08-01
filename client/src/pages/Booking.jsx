@@ -11,14 +11,14 @@ import s17 from '../assets/Screenshot (17).png';
 import s9  from '../assets/Screenshot (9).png';
 
 const roomOptions = [
-  { value: 'classic',      label: 'Classic Room — $95/night' },
-  { value: 'superior',     label: 'Superior Room — $140/night' },
-  { value: 'deluxe',       label: 'Deluxe Suite — $250/night' },
-  { value: 'executive',    label: 'Executive Suite — $380/night' },
-  { value: 'family',       label: 'Family Suite — $310/night' },
-  { value: 'penthouse',    label: 'Penthouse Suite — $650/night' },
-  { value: 'honeymoon',    label: 'Honeymoon Suite — $350/night' },
-  { value: 'presidential', label: 'Presidential Suite — $900/night' },
+  { value: 'classic',      label: 'Classic Room — ETB 5,500/night' },
+  { value: 'superior',     label: 'Superior Room — ETB 8,200/night' },
+  { value: 'deluxe',       label: 'Deluxe Suite — ETB 14,500/night' },
+  { value: 'executive',    label: 'Executive Suite — ETB 22,000/night' },
+  { value: 'family',       label: 'Family Suite — ETB 18,000/night' },
+  { value: 'penthouse',    label: 'Penthouse Suite — ETB 38,000/night' },
+  { value: 'honeymoon',    label: 'Honeymoon Suite — ETB 20,500/night' },
+  { value: 'presidential', label: 'Presidential Suite — ETB 52,000/night' },
 ];
 
 const perks = [
@@ -31,12 +31,12 @@ const perks = [
 ];
 
 const featuredRooms = [
-  { img: s8,  name: 'Deluxe Suite',    price: '$250' },
-  { img: s11, name: 'Penthouse Suite', price: '$650' },
-  { img: s14, name: 'Honeymoon Suite', price: '$350' },
-  { img: s10, name: 'Family Suite',    price: '$310' },
-  { img: s17, name: 'Presidential',   price: '$900' },
-  { img: s9,  name: 'Executive Suite', price: '$380' },
+  { img: s8,  name: 'Deluxe Suite',    price: 'ETB 14,500' },
+  { img: s11, name: 'Penthouse Suite', price: 'ETB 38,000' },
+  { img: s14, name: 'Honeymoon Suite', price: 'ETB 20,500' },
+  { img: s10, name: 'Family Suite',    price: 'ETB 18,000' },
+  { img: s17, name: 'Presidential',    price: 'ETB 52,000' },
+  { img: s9,  name: 'Executive Suite', price: 'ETB 22,000' },
 ];
 
 const Booking = () => {
@@ -80,7 +80,7 @@ const Booking = () => {
         setError('Booking failed. Please try again or call us directly.');
       }
     } catch {
-      setError('Could not reach the server. Please call +233 30 000 1234 to book.');
+      setError('Could not reach the server. Please call +251 11 000 1234 to book.');
     }
   };
 
@@ -128,7 +128,7 @@ const Booking = () => {
                   Thank you, <strong>{form.firstName}</strong>! We've received your reservation
                   request and will send a confirmation to <strong>{form.email}</strong> within 30 minutes.
                 </p>
-                <p>For immediate assistance, call us at <strong>+233 30 000 1234</strong>.</p>
+                <p>For immediate assistance, call us at <strong>+251 11 000 1234</strong>.</p>
                 <button className="btn-primary" onClick={() => setSent(false)}>Make Another Booking</button>
               </div>
             ) : (
@@ -154,7 +154,7 @@ const Booking = () => {
                   </div>
                   <div className="form-group">
                     <label htmlFor="bphone">Phone Number</label>
-                    <input id="bphone" name="phone" type="tel" placeholder="+233 00 000 0000" value={form.phone} onChange={handle} />
+                    <input id="bphone" name="phone" type="tel" placeholder="+251 91 000 0000" value={form.phone} onChange={handle} />
                   </div>
                 </div>
 
@@ -223,7 +223,7 @@ const Booking = () => {
             <div className="booking-contact-box">
               <h4>Need Help Booking?</h4>
               <p>Our reservations team is available 24/7.</p>
-              <p>📞 <strong>+233 30 000 1234</strong></p>
+              <p>📞 <strong>+251 11 000 1234</strong></p>
               <p>✉️ <strong>reservations@hemenhotel.com</strong></p>
             </div>
           </motion.div>
