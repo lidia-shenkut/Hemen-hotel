@@ -1,0 +1,543 @@
+/* ============================================================
+   HEMEN HOTEL — GALLERY PAGE STYLES
+   ============================================================ */
+
+/* ── Hero ── */
+.gal-hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: var(--header-h);
+}
+
+.gal-hero-bg {
+  position: absolute;
+  inset: -20%;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+  filter: brightness(0.45) saturate(1.2);
+}
+
+/* grain texture overlay */
+.gal-hero-noise {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.gal-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0 1.5rem;
+}
+
+.gal-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.gal-line {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.6;
+}
+
+.gal-hero-title {
+  font-size: clamp(4rem, 12vw, 9rem);
+  font-weight: 900;
+  line-height: 0.92;
+  color: #fff;
+  letter-spacing: -0.03em;
+  text-shadow: 0 4px 60px rgba(0,0,0,0.4);
+}
+
+.gal-hero-title em {
+  font-style: italic;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gal-hero-sub {
+  color: rgba(255,255,255,0.55);
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.gal-hero-scroll {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: rgba(255,255,255,0.4);
+  font-size: 0.78rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 1rem;
+}
+
+.gal-scroll-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: blink 1.6s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.3; transform: scale(0.6); }
+}
+
+/* floating image strip at bottom of hero */
+.gal-hero-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  gap: 4px;
+  height: 110px;
+}
+
+.gal-strip-thumb {
+  flex: 1;
+  overflow: hidden;
+  opacity: 0.55;
+  transition: opacity 0.3s, flex 0.4s;
+  cursor: pointer;
+}
+
+.gal-strip-thumb:hover { opacity: 1; flex: 1.8; }
+
+.gal-strip-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.8);
+  transition: filter 0.3s, transform 0.4s;
+}
+
+.gal-strip-thumb:hover img { filter: saturate(1.3); transform: scale(1.05); }
+
+/* ── Filter bar ── */
+.gal-filter-bar {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 100;
+  background: rgba(13,15,18,0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(201,168,76,0.12);
+  padding: 0 1.5rem;
+}
+
+.gal-filter-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 60px;
+}
+
+.gal-filter-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  background: none;
+  border: none;
+  color: rgba(232,228,220,0.5);
+  font-family: var(--font-primary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.25s;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  z-index: 0;
+}
+
+.gal-filter-btn:hover { color: var(--gold-light); }
+.gal-filter-btn.active { color: #000; font-weight: 700; }
+
+.gal-filter-icon { font-size: 0.9rem; }
+
+/* gold pill that slides between active buttons */
+.gal-filter-pill {
+  position: absolute;
+  inset: 0;
+  background: var(--gradient);
+  border-radius: var(--radius-sm);
+  z-index: -1;
+}
+
+.gal-filter-count {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ── Masonry grid ── */
+.gal-section {
+  padding: 3rem 1.5rem 6rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.gal-masonry {
+  columns: 4;
+  column-gap: 10px;
+}
+
+@media (max-width: 1200px) { .gal-masonry { columns: 3; } }
+@media (max-width: 768px)  { .gal-masonry { columns: 2; } }
+@media (max-width: 480px)  { .gal-masonry { columns: 1; } }
+
+/* ── Individual card ── */
+.gal-card {
+  position: relative;
+  break-inside: avoid;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: var(--dark-3);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+  transition: box-shadow 0.4s, transform 0.4s;
+}
+
+.gal-card:hover {
+  transform: translateY(-4px) scale(1.012);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.55), 0 0 0 1px rgba(201,168,76,0.25);
+  z-index: 2;
+}
+
+/* feature card spans 2 columns */
+.gal-card--feature {
+  break-inside: avoid;
+}
+
+.gal-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s cubic-bezier(0.22,1,0.36,1), opacity 0.4s;
+}
+
+.gal-card:hover img { transform: scale(1.06); }
+
+/* shimmer loading placeholder */
+.gal-shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--dark-3) 25%, var(--dark-2) 50%, var(--dark-3) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* hover overlay */
+.gal-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.82) 0%,
+    rgba(0,0,0,0.2)  45%,
+    transparent      70%
+  );
+  opacity: 0;
+  transition: opacity 0.35s;
+  display: flex;
+  align-items: flex-end;
+}
+
+.gal-card:hover .gal-card-overlay { opacity: 1; }
+
+.gal-card-overlay-inner {
+  padding: 1.25rem 1.1rem;
+  transform: translateY(8px);
+  transition: transform 0.35s;
+  width: 100%;
+}
+
+.gal-card:hover .gal-card-overlay-inner { transform: translateY(0); }
+
+.gal-card-cat {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+
+.gal-card-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem;
+  line-height: 1.3;
+}
+
+.gal-card-zoom {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 1px;
+}
+
+/* gold corner accent that appears on hover */
+.gal-card-corner {
+  position: absolute;
+  top: 0; left: 0;
+  width: 0; height: 0;
+  border-top: 0px solid var(--gold);
+  border-right: 0px solid transparent;
+  transition: border-top-width 0.3s, border-right-width 0.3s;
+  opacity: 0.7;
+}
+
+.gal-card:hover .gal-card-corner {
+  border-top-width: 40px;
+  border-right-width: 40px;
+}
+
+/* ── Lightbox ── */
+.gal-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* blurred bg derived from the image itself */
+.gal-lb-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(40px) brightness(0.25) saturate(1.4);
+  transform: scale(1.08);
+}
+
+/* dark overlay on top of blur */
+.gal-lightbox::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.72);
+}
+
+/* close button */
+.gal-lb-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 10;
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.gal-lb-close:hover {
+  background: rgba(201,168,76,0.9);
+  border-color: var(--gold);
+  color: #000;
+  transform: rotate(90deg);
+}
+
+/* photo counter top-left */
+.gal-lb-counter {
+  position: absolute;
+  top: 1.75rem;
+  left: 1.75rem;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.gal-lb-sep {
+  width: 20px;
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+}
+
+/* image stage — contains the animated img */
+.gal-lb-stage {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  overflow: hidden;
+  padding: 4rem 5rem 1rem;
+}
+
+.gal-lb-img {
+  max-width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.7);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.gal-lb-img:active { cursor: grabbing; }
+
+/* caption */
+.gal-lb-caption {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 0.75rem 1rem 0;
+}
+
+.gal-lb-cat {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.gal-lb-caption h3 {
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.9);
+  font-weight: 600;
+}
+
+/* nav arrows */
+.gal-lb-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.gal-lb-nav:hover {
+  background: var(--gradient);
+  border-color: transparent;
+  color: #000;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.gal-lb-nav--prev { left: 1.25rem; }
+.gal-lb-nav--next { right: 1.25rem; }
+
+@media (max-width: 640px) {
+  .gal-lb-nav--prev { left: 0.5rem; }
+  .gal-lb-nav--next { right: 0.5rem; }
+  .gal-lb-stage { padding: 4rem 3rem 1rem; }
+}
+
+/* thumbnail strip at the bottom */
+.gal-lb-thumbs {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  max-width: 100vw;
+  padding: 0.75rem 1.5rem 1rem;
+  scrollbar-width: none;
+}
+
+.gal-lb-thumbs::-webkit-scrollbar { display: none; }
+
+.gal-lb-thumb {
+  position: relative;
+  width: 60px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.4;
+  transition: opacity 0.25s, transform 0.25s;
+}
+
+.gal-lb-thumb.active { opacity: 1; }
+.gal-lb-thumb:hover  { opacity: 0.85; transform: translateY(-2px); }
+
+.gal-lb-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* gold ring on active thumb */
+.gal-lb-thumb-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 5px;
+  border: 2px solid var(--gold);
+  pointer-events: none;
+}
