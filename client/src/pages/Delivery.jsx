@@ -17,34 +17,33 @@ const categories = ['All', 'Mains', 'Pizza', 'Drinks', 'Desserts', 'Starters'];
 
 const menu = [
   // Starters
-  { id: 1,  cat: 'Starters',  img: s18,    name: 'Lobster Bisque',        desc: 'Velvety bisque with cognac cream and chive oil.',                price: 18,  time: '15 min' },
-  { id: 2,  cat: 'Starters',  img: table2, name: 'Charcuterie Board',     desc: 'Cured meats, artisan cheeses, fig jam and sourdough.',           price: 24,  time: '10 min' },
-  { id: 3,  cat: 'Starters',  img: s19,    name: 'Tuna Tartare',          desc: 'Fresh yellowfin tuna, avocado, sesame and ponzu.',               price: 22,  time: '12 min' },
+  { id: 1,  cat: 'Starters',  img: s18,    name: 'Azifa',                  desc: 'Ethiopian green lentil salad with jalapeño, mustard and lime — refreshing and bold.',     price: 220,  time: '10 min' },
+  { id: 2,  cat: 'Starters',  img: table2, name: 'Kategna',                desc: 'Crispy injera topped with spiced niter kibbeh butter and berbere, served warm.',          price: 180,  time: '8 min'  },
+  { id: 3,  cat: 'Starters',  img: s19,    name: 'Gomen Kitfo',            desc: 'Minced collard greens sautéed in spiced butter with mitmita — light and flavourful.',      price: 200,  time: '12 min' },
   // Mains
-  { id: 4,  cat: 'Mains',     img: table,  name: 'Grilled Sea Bass',      desc: 'Pan-seared sea bass, saffron risotto and lemon butter sauce.',   price: 38,  time: '25 min' },
-  { id: 5,  cat: 'Mains',     img: s25,    name: 'Wagyu Beef Tenderloin', desc: '200g A5 wagyu, truffle mash and red wine jus.',                  price: 65,  time: '30 min' },
-  { id: 6,  cat: 'Mains',     img: s18,    name: 'Lamb Rack',             desc: 'Herb-crusted rack of lamb, roasted root vegetables.',            price: 48,  time: '30 min' },
-  { id: 7,  cat: 'Mains',     img: table2, name: 'Mushroom Risotto',      desc: 'Wild mushroom risotto, aged parmesan and truffle oil.',          price: 28,  time: '20 min' },
+  { id: 4,  cat: 'Mains',     img: table,  name: 'Doro Wat',               desc: 'Ethiopia\'s iconic slow-cooked chicken stew in rich berbere sauce with a whole boiled egg.', price: 480,  time: '25 min' },
+  { id: 5,  cat: 'Mains',     img: s25,    name: 'Kitfo',                  desc: 'Premium Ethiopian steak tartare, minced raw beef spiced with mitmita and niter kibbeh.',  price: 650,  time: '15 min' },
+  { id: 6,  cat: 'Mains',     img: s18,    name: 'Tibs Firfir',            desc: 'Sautéed lamb tibs tossed with torn injera, rosemary, jalapeño and awaze sauce.',         price: 520,  time: '20 min' },
+  { id: 7,  cat: 'Mains',     img: table2, name: 'Shiro Wat',              desc: 'Silky slow-cooked chickpea flour stew with onions, garlic and aromatic spices.',          price: 320,  time: '20 min' },
   // Pizza
-  { id: 8,  cat: 'Pizza',     img: piza,   name: 'Margherita Royale',     desc: 'San Marzano tomato, fresh buffalo mozzarella and basil.',        price: 22,  time: '20 min' },
-  { id: 9,  cat: 'Pizza',     img: piza1,  name: 'Truffle & Prosciutto',  desc: 'Black truffle cream, prosciutto crudo and rocket.',              price: 28,  time: '22 min' },
-  { id: 10, cat: 'Pizza',     img: piza,   name: 'Quattro Formaggi',      desc: 'Four artisan cheeses, honey drizzle and caramelised onion.',     price: 26,  time: '20 min' },
-  { id: 11, cat: 'Pizza',     img: piza1,  name: 'Hemen Special',         desc: 'Spiced lamb, roasted peppers, feta and mint yoghurt.',           price: 30,  time: '22 min' },
+  { id: 8,  cat: 'Pizza',     img: piza,   name: 'Berbere Chicken Pizza',  desc: 'Tomato base, spiced berbere chicken, red onion, jalapeño and ayib cheese.',              price: 380,  time: '20 min' },
+  { id: 9,  cat: 'Pizza',     img: piza1,  name: 'Tibs Pizza',             desc: 'Awaze-marinated lamb tibs, caramelised onion, rosemary and mozzarella.',                 price: 420,  time: '22 min' },
+  { id: 10, cat: 'Pizza',     img: piza,   name: 'Veggie Injera Pizza',    desc: 'Injera base, shiro, gomen, misir and ayib — a fusion of tradition and flavour.',          price: 340,  time: '20 min' },
+  { id: 11, cat: 'Pizza',     img: piza1,  name: 'Hemen Special Pizza',    desc: 'Kitfo-spiced beef, roasted peppers, ayib cheese and fresh herbs.',                       price: 450,  time: '22 min' },
   // Drinks
-  { id: 12, cat: 'Drinks',    img: orange, name: 'Fresh Orange Juice',    desc: 'Cold-pressed, no additives, pure citrus.',                       price: 8,   time: '5 min'  },
-  { id: 13, cat: 'Drinks',    img: orange, name: 'Tropical Smoothie',     desc: 'Mango, pineapple, coconut milk and a hint of lime.',             price: 10,  time: '5 min'  },
-  { id: 14, cat: 'Drinks',    img: orange, name: 'Sparkling Lemonade',    desc: 'House-made lemonade with rosemary and elderflower.',             price: 9,   time: '5 min'  },
-  { id: 15, cat: 'Drinks',    img: orange, name: 'Espresso Martini',      desc: 'Double espresso, vodka, Kahlúa — shaken to perfection.',         price: 14,  time: '8 min'  },
+  { id: 12, cat: 'Drinks',    img: orange, name: 'Tej (Honey Wine)',       desc: 'Traditional Ethiopian honey wine — sweet, amber and lightly fermented.',                 price: 150,  time: '5 min'  },
+  { id: 13, cat: 'Drinks',    img: orange, name: 'Buna (Ethiopian Coffee)',desc: 'Fresh-roasted whole bean Ethiopian coffee, prepared in the traditional ceremony style.',  price: 120,  time: '8 min'  },
+  { id: 14, cat: 'Drinks',    img: orange, name: 'Avocado Juice',          desc: 'Thick, creamy blended avocado juice — Ethiopia\'s favourite refreshment.',               price: 100,  time: '5 min'  },
+  { id: 15, cat: 'Drinks',    img: orange, name: 'Tamarind Cooler',        desc: 'House-made tamarind drink with ginger, lime and a pinch of cardamom.',                  price: 110,  time: '5 min'  },
   // Desserts
-  { id: 16, cat: 'Desserts',  img: s19,    name: 'Chocolate Fondant',     desc: 'Warm dark chocolate fondant, vanilla bean ice cream.',           price: 14,  time: '15 min' },
-  { id: 17, cat: 'Desserts',  img: sofa,   name: 'Crème Brûlée',          desc: 'Classic vanilla crème brûlée with caramel crust.',              price: 12,  time: '10 min' },
-  { id: 18, cat: 'Desserts',  img: s25,    name: 'Tiramisu',              desc: 'House-made tiramisu with Kahlúa-soaked ladyfingers.',            price: 13,  time: '10 min' },
+  { id: 16, cat: 'Desserts',  img: s19,    name: 'Himbasha',               desc: 'Traditional Ethiopian celebration bread — sweet, spiced with cardamom and sesame.',      price: 160,  time: '10 min' },
+  { id: 17, cat: 'Desserts',  img: sofa,   name: 'Ye\'abesha Genfo',       desc: 'Warm Ethiopian porridge with spiced niter kibbeh, berbere and honey drizzle.',           price: 140,  time: '10 min' },
+  { id: 18, cat: 'Desserts',  img: s25,    name: 'Baklava with Tej Syrup', desc: 'Flaky layered baklava soaked in Ethiopian tej honey syrup and topped with pistachios.',  price: 180,  time: '12 min' },
 ];
 
 const Delivery = () => {
   const [cat, setCat]     = useState('All');
-  const [cart, setCart]   = useState([]);       // [{ item, qty }]
-  const [cartOpen, setCartOpen] = useState(false);
+  const [cart, setCart]   = useState([]);
   const [order, setOrder] = useState({ name: '', phone: '', address: '', notes: '' });
   const [placed, setPlaced] = useState(false);
   const [error, setError]   = useState('');
@@ -92,7 +91,7 @@ const Delivery = () => {
         setPlaced(true);
         setCart([]);
       } else {
-        setError('Could not place order. Please call us directly: +233 30 000 1234');
+        setError('Could not place order. Please call us directly: +251 11 000 1234');
       }
     } catch {
       // backend not running — still confirm for demo
@@ -158,7 +157,7 @@ const Delivery = () => {
                       <div className="menu-info">
                         <div className="menu-top">
                           <h3>{item.name}</h3>
-                          <span className="menu-price">${item.price}</span>
+                          <span className="menu-price">ETB {item.price}</span>
                         </div>
                         <p>{item.desc}</p>
                         {inCart ? (
@@ -195,20 +194,20 @@ const Delivery = () => {
                       <div key={c.item.id} className="cart-row">
                         <div className="cart-row-info">
                           <span className="cart-name">{c.item.name}</span>
-                          <span className="cart-sub">${c.item.price} × {c.qty}</span>
+                          <span className="cart-sub">ETB {c.item.price} × {c.qty}</span>
                         </div>
                         <div className="qty-control small">
                           <button onClick={() => removeOne(c.item.id)}>−</button>
                           <span>{c.qty}</span>
                           <button onClick={() => addToCart(c.item)}>+</button>
                         </div>
-                        <span className="cart-line-total">${(c.item.price * c.qty).toFixed(2)}</span>
+                        <span className="cart-line-total">ETB {(c.item.price * c.qty).toLocaleString()}</span>
                       </div>
                     ))}
                   </div>
                   <div className="cart-total">
                     <span>Total</span>
-                    <span>${total.toFixed(2)}</span>
+                    <span>ETB {total.toLocaleString()}</span>
                   </div>
                 </>
               )}
@@ -220,7 +219,7 @@ const Delivery = () => {
                 <span className="success-icon">🎉</span>
                 <h3>Order Placed!</h3>
                 <p>We've received your order and it'll be with you in 30–45 minutes.</p>
-                <p>Questions? Call <strong>+233 30 000 1234</strong></p>
+                <p>Questions? Call <strong>+251 11 000 1234</strong></p>
                 <button className="btn-primary" onClick={() => setPlaced(false)}>Order Again</button>
               </div>
             ) : (
@@ -233,7 +232,7 @@ const Delivery = () => {
                 </div>
                 <div className="form-group">
                   <label htmlFor="dphone">Phone Number *</label>
-                  <input id="dphone" name="phone" type="tel" placeholder="+233 00 000 0000" value={order.phone} onChange={handleOrderChange} required />
+                  <input id="dphone" name="phone" type="tel" placeholder="+251 91 000 0000" value={order.phone} onChange={handleOrderChange} required />
                 </div>
                 <div className="form-group">
                   <label htmlFor="daddress">Delivery Address *</label>
@@ -244,9 +243,9 @@ const Delivery = () => {
                   <input id="dnotes" name="notes" type="text" placeholder="e.g. No onions, extra sauce..." value={order.notes} onChange={handleOrderChange} />
                 </div>
                 <button type="submit" className="btn-primary btn-full">
-                  Place Order{total > 0 ? ` · $${total.toFixed(2)}` : ''}
+                  Place Order{total > 0 ? ` · ETB ${total.toLocaleString()}` : ''}
                 </button>
-                <p className="form-note">📞 Or call us: +233 30 000 1234</p>
+                <p className="form-note">📞 Or call us: +251 11 000 1234</p>
               </form>
             )}
           </div>
